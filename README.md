@@ -2,7 +2,8 @@
 
 ## AIM
  To sketch the given drawing with dimensions using fusion 360 tool.
- 
+ ## DATE: 30/11/2026
+ ## NAME: RITHIKA PRIYADHARSHINI M
 ## REQUIREMENTS
  1. Autodesk fusion 360
  2. Windows 10
@@ -36,7 +37,8 @@
  ![image](https://user-images.githubusercontent.com/113594316/198233336-dd9f5c19-481b-486a-928a-99c32a732f89.png)
 
  ## OUTPUT
- 
+<img width="1600" height="742" alt="solid 2" src="https://github.com/user-attachments/assets/844f7316-d2a0-4c79-8807-53f8ec3bbbfa" />
+ <img width="1152" height="812" alt="1 1" src="https://github.com/user-attachments/assets/db548247-e832-45c4-a0e4-1232c18e8171" />
  
  ## RESULT
  Thus the given sketch is drawn and drafted using fusion 360 tool.
